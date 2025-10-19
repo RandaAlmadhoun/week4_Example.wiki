@@ -1,10 +1,10 @@
-🧩 Overview
+# 🧩 Overview
 
 This section explains how each major class and component in the Observer Pattern example works, and how they interact to form the complete design pattern.
 The goal is to help you understand how code structure reflects the pattern’s roles and relationships.
 
-🧱 Major Classes and Components
-1. IObserver (Interface)
+# 🧱 Major Classes and Components
+## 1. IObserver (Interface)
 
 Defines a single method that all observers must implement.
 ```csharp
@@ -16,7 +16,7 @@ public interface IObserver
 Represents the Observer role in the pattern (also called Subscriber).
 
 Any class that wants to receive updates from the subject must implement this interface.
-2. Student (Concrete Observer)
+## 2. Student (Concrete Observer)
 
 Implements the IObserver interface and represents a subscriber that receives notifications.
 ```csharp
@@ -37,7 +37,7 @@ public class Student : IObserver
 ```
 When the CoursePortal posts a new announcement, each registered Student object automatically receives the message.
 
-3. CoursePortal (Subject / Publisher)
+## 3. CoursePortal (Subject / Publisher)
 
 Acts as the Subject (Publisher) that notifies all registered observers (students).
 ```csharp
